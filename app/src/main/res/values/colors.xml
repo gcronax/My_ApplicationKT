@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="Primary">#FFF56642</color>
+    <color name="Secondary">#FF416DF4</color>
+    <color name="Tertiary">#FFF5F442</color>
+    <color name="Surface">#6695B696</color>
+    <color name="PrimaryD">#FFF53011</color>
+    <color name="SecondaryD">#FF2571F5</color>
+    <color name="TertiaryD">#FFB5F511</color>
+</resources>
